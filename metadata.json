@@ -1,0 +1,6 @@
+{
+  "name": "Snowflakes & Balloons",
+  "description": "A formal presentation application that lets users trigger interactive snowflake and balloon animations on demand.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
